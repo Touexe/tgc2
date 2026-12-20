@@ -1,0 +1,12 @@
+# assistant/editor state
+.claude/
+.opencode/
+
+# openspec artifacts
+openspec/
+
+# local archive
+tgc2.zip
+
+# build artifact with baked-in secrets
+agent.exe
